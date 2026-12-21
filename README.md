@@ -26,7 +26,7 @@ Jest proste menu z czterema opcjami: nowa gra, wczytanie zapisu, podgląd liczby
 ## Jak działa kod
 
 ### Stany programu (`main.cpp`)
-Do przełączania między menu, grą, wynikami i wyjściem służy `enum class GameStateMode { Menu, Playing, Scores, Exiting }`. W pętli okna program sprawdza aktualny stan. W menu obsługuje strzałki i Enter, w trakcie gry wywołuje `game.update(dt)`, a przy wygranej lub przegranej cofa do menu. Przy wygranej dodatkowo podbija licznik i nadpisuje `wyniki.txt`.
+Do przełączania między menu, grą, wynikami i wyjściem służy `enum class GameStateMode { Menu, Playing, Scores, Exiting }`. W pętli okna program sprawdza aktualny stan. W menu obsługuje strzałki i Enter, w trakcie gry wywołuje `game.update()`, a przy wygranej lub przegranej cofa do menu. Przy wygranej dodatkowo podbija licznik i nadpisuje `wyniki.txt`.
 
 ### Kolizje piłki z blokami (`Game::update`)
 Dla każdego bloku program szuka punktu na jego krawędzi położonego najbliżej środka piłki za pomocą `std::clamp`:
