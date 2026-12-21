@@ -25,10 +25,8 @@ Game::Game()
     }
 }
 
-void Game::update(sf::Time dt)
+void Game::update()
 {
-    (void)dt;
-
     if (m_isGameOver)
     {
         return;

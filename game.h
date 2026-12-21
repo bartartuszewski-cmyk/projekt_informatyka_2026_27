@@ -27,7 +27,7 @@ private:
 
 public:
     Game();
-    void update(sf::Time dt);
+    void update();
     void render(sf::RenderTarget& target);
     bool save(const std::string& filename);
     bool load(const std::string& filename);

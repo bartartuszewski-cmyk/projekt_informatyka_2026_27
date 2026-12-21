@@ -84,10 +84,9 @@ int main() {
                 }
             }
         }
-
-        sf::Time dt = deltaClock.restart();
+        
         if (currentState == GameStateMode::Playing) {
-            game.update(dt);
+            game.update();
             if (game.isWin()) {
                 ++wins;
                 saveWins(wins);
